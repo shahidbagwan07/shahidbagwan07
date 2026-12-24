@@ -50,6 +50,15 @@ A platform designed to analyze microservice dependencies, identify services affe
 **Technologies:** Java | Spring Boot | React | Kafka | Docker | Kubernetes
 
 ---
+### 🧩 Java Quiz Application
+
+**Interactive Quiz Application | Individual Project | Live Demo**
+
+A browser-based quiz application featuring an interactive quiz experience, results screen, and leaderboard.
+
+**Technologies:** React 19 | TypeScript | Vite | Tailwind CSS | Framer Motion
+
+🔗 [GitHub Repository](https://github.com/shahidbagwan07/Java-Quiz-App) | [Live Demo](https://java-quiz-app-nu.vercel.app/)
 
 ## 📊 GitHub Statistics
 
